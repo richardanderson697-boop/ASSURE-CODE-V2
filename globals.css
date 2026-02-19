@@ -1,6 +1,5 @@
 @import 'tailwindcss';
 @import 'tw-animate-css';
-@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400;500;600&family=IBM+Plex+Sans:wght@300;400;500;600&family=Bebas+Neue&display=swap');
 
 @custom-variant dark (&:is(.dark *));
 
@@ -40,10 +39,10 @@
   --blue-dim:      #001a3d;
   --blue-glow:     rgba(77, 159, 255, 0.1);
 
-  /* Typography */
-  --font-display:  'Bebas Neue', sans-serif;
-  --font-ui:       'IBM Plex Sans', sans-serif;
-  --font-mono:     'IBM Plex Mono', monospace;
+  /* Typography - using system fonts for better performance */
+  --font-display:  ui-sans-serif, system-ui, sans-serif;
+  --font-ui:       ui-sans-serif, system-ui, sans-serif;
+  --font-mono:     ui-monospace, 'Cascadia Code', 'Source Code Pro', Menlo, Consolas, 'DejaVu Sans Mono', monospace;
 
   /* Spacing */
   --sidebar-w:     240px;
